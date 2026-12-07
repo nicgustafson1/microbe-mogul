@@ -2,6 +2,15 @@
 
 Every update, newest first, in the words the game's own Updates screen uses.
 
+## 4.2.5 — Nitrogen upgrades and clearer names
+
+_6 Dec 2026_
+
+- The nitrogen transporter now has Longer reach upgrades, six levels like the glucose and phosphate transporters.
+- Molecules show their short name first in bold, then the full name (G6P Glucose 6-phosphate), in the glossary, the molecule card and its tooltip.
+- Every molecule with a limit now shows its maximum on its card, and the limit grows with the size of the cell.
+- A division needs half the protein it did (5 at the first width). A bound RNA is now drawn wrapped round its ribosome.
+
 ## 4.2.4 — Keyboard fix and more links
 
 _6 Dec 2026_
