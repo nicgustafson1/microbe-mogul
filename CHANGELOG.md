@@ -2,6 +2,20 @@
 
 Every update, newest first, in the words the game's own Updates screen uses.
 
+## 4.4.0 — A guided tour, Find, and a Discord
+
+_8 Dec 2026_
+
+- A guided tour of the game: it lights up the real buttons one at a time and tells you what each does and why. It is offered the first time you play and any time from Menu > Tutorial, and you can skip it or pick a chapter.
+- Find for enzymes and mouths: tap Find on a selected enzyme or mouth, or beside it in the build list, and every one of that kind lights up in the cell.
+- The enzyme card keeps its buttons where they are, so a button no longer jumps away just as you tap it.
+- The Pathway panel is gone, because its advice could not tell what plan you were following. Enzyme cards still say when an enzyme is switched off or waiting and for what, and the banner still warns you when you are running out of a molecule.
+- Join the Discord: a new button in the Menu opens the Microbe Mogul community server, for chat, ideas and bug reports.
+- What's new now shows every update since you last played, in one scrolling list, not only the newest one.
+- The glossary is more accurate: pages about real biology now end with what science has not settled yet and the papers they are based on, and several pages were corrected against those papers.
+- Enzymes show their short name first, in bold, and the tech tree is easier to read: zoomed out, each card is a simple block with its price, and a Next up button finds what you can buy.
+- Text that ran off the edge or was cut short on phones and tablets now fits, and the title screen says Cellular Metabolism.
+
 ## 4.2.5 — Nitrogen upgrades and clearer names
 
 _6 Dec 2026_

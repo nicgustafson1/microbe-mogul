@@ -22,6 +22,13 @@ same words as the game's own Updates screen.
 
 Store versions can arrive a day or two after a release is posted here, while each store reviews it.
 
+## Community and bug reports
+
+Join the player community on Discord: **https://discord.gg/6C64KNpwMq**. Share your cells, ask
+questions and see what is coming. To report a bug, post in the bug reports channel and pick the tag
+for your device (iPhone, iPad, Android, Windows or Mac). In the game, the same invite is the
+**Join the Discord** button in the Menu.
+
 ## About this page
 
 This repository holds only the public update notes. The game itself is closed source, and this page
