@@ -2,6 +2,16 @@
 
 Every update, newest first, in the words the game's own Updates screen uses.
 
+## 4.5.0 — A full cell, swim lock and new looks
+
+_9 Dec 2026_
+
+- A full cell: molecules no longer group by size when the cell is packed, and the cell stops taking in molecules once it is 90% full. A warning shows at 81%, and when the cell is full you can throw away molecules it could buy back or make again (Discard, on the banner or on a molecule's page).
+- Swim lock: press the Lock button above the turn buttons, or X, and the cell keeps swimming the way you were steering until you unlock it. Q and E still turn it.
+- Enzymes are drawn by family (kinases, polymerases, dehydrogenases, barrels and membrane proteins), with a Classic switch in Settings for the old look.
+- Settings have their own screen, and the templates you save now carry over to every new game (ones you cannot build yet are greyed until you unlock what they need).
+- How to play now fits every screen size, and a new game no longer starts with the last game's nucleus.
+
 ## 4.4.0 — A guided tour, Find, and a Discord
 
 _8 Dec 2026_
