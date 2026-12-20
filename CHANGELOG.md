@@ -2,6 +2,20 @@
 
 Every update, newest first, in the words the game's own Updates screen uses.
 
+## 5.0.0 — Mitochondria: your cell takes in a partner
+
+_20 Dec 2026_
+
+- Mitochondria: a new tech branch (after ATP synthase and Growth VIII). Find the rare alphaproteobacterium in the lake, chase it and wrap your membrane round it. Real mitochondria began the same way, as a bacterium living inside another cell.
+- Moving in: your electron transport chain, ATP synthase, pyruvate dehydrogenase and the Krebs cycle move into the mitochondrion, which keeps its own proton gradient. Your flagella switch to running on ATP.
+- A sealed inner membrane: molecules cross only through carriers you build (pyruvate, ADP/ATP and phosphate), the glycerol 3-phosphate shuttle and the external NADH dehydrogenase. ADP travels to the carriers through the space between the two membranes.
+- Grow your mitochondria with cristae (the inner folds), fission and fusion. A Mitochondria panel shows each one, Even out shares their molecules, and supercomplexes can join on the inner membrane.
+- Becoming like yeast: CoA stays on its own side of the inner membrane, so new cards make acetyl-CoA in the cytosol (pyruvate decarboxylase, aldehyde dehydrogenase, acetyl-CoA synthetase), and alcohol dehydrogenase makes ethanol.
+- Concentrations: a molecule's page shows where it is and how concentrated it is in each part of the cell, and Settings > Amounts can show the top bar in millimolar. Buying and selling in the Metabolites shop asks which compartment.
+- A new tour chapter, new goals and new glossary pages about mitochondria and endosymbiosis, with their sources.
+- Easier play: sort the top bar by count, Find all on a molecule's card, drag the maps, new cells get a suggested name, shop limits grow with your cell, and swim lock works with a second finger while you steer.
+- Fixes: oxaloacetate no longer piles up in the mitochondria (PEP carboxylase now needs acetyl-CoA, as the real enzyme does), enzymes pull one molecule at a time and the nearer enzyme wins it, extra phosphate leaves the cell sooner, upgrades switched off for lack of ATP come back on by themselves, your music keeps playing on iPhone and iPad, and a save opened by an older copy of the game is put right.
+
 ## 4.5.0 — A full cell, swim lock and new looks
 
 _9 Dec 2026_
