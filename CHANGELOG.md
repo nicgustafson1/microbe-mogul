@@ -2,6 +2,20 @@
 
 Every update, newest first, in the words the game's own Updates screen uses.
 
+## 5.1.0 — The lake comes alive
+
+_24 Dec 2026_
+
+- New life in the lake: nine new bacteria, each at home somewhere of its own. Purple sulfur cells, sulfur gliders and the tiny vampires that ride them live at the sulfide seeps, methane eaters and the chalk giant in the dark deep, and rust spinners, hot gliders, brine rods and thread-formers in iron seeps, hot springs, brine pools and open water.
+- Phages and protists: virus outbreaks burst one kind of bacterium at a time, and sometimes the phage is after you. Swim out before the infection meter fills, or research CRISPR immunity. The flagellate, a much bigger hunter, swallows small bacteria.
+- Seasons and currents: the lake has a year of four seasons that changes its warmth, oxygen and food, and wind and streams that carry you and everything small along the shore.
+- Landmarks and a lake journal: find sunken leaves, fallen insects, stream mouths and reed beds, each with food and an EP reward. The big map keeps a journal of what you have found.
+- A sharper lake map with food at its real size, a key, a scale bar and layers you can switch off, and new water: deeper colours, sunlight on the floor and shapes far below. The inside of your cell is now green.
+- Mitochondria: complexes move in whole and stay joined. You can have two at most, each two thirds the size of a full one, and they grow with your cell. If you had Fission II, its cost is paid back. They never overlap the nucleus, which now tops out at 12% of the cell.
+- PEP carboxylase uses bicarbonate the cell keeps from its own CO2, and its switch reaches for acetyl-CoA. Mitochondria hold up to 10 times the cytosol's phosphate.
+- Stuck? Menu > Move to open water sets you free at no cost, and a cell can no longer grow too big for the way out.
+- Smoother play: less work for big cells and far zoom, electron carriers no longer shake in place, and top bar chips appear as soon as you can make the molecule. New goals, tour steps and glossary pages with their sources.
+
 ## 5.0.0 — Mitochondria: your cell takes in a partner
 
 _20 Dec 2026_
