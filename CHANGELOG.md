@@ -2,6 +2,20 @@
 
 Every update, newest first, in the words the game's own Updates screen uses.
 
+## 5.2.0 — The hunting update
+
+_26 Dec 2026_
+
+- Hunt back. Build a spear, modelled on the molecular spear real bacteria strike with, and press Strike (V). A burst bacterium spills its glucose, phosphate and ammonium, and your transporters drink from the spill. Wall-cutting tips and three damage upgrades make each hit count for more.
+- The harpoon (Z) reaches twice as far as a spear, wounds the prey and reels it in to your spears or your mouth. It costs 3 ATP and one protein a shot, and has three damage upgrades of its own. The real harpoons it is based on belong to a single-celled eukaryote, not a bacterium, and the glossary says so.
+- Swallow prey whole (C). The feeding cup is a wide stretch of your own membrane that reaches out, wraps round a smaller bacterium and draws it in. Inside, the prey pops into glucose, phosphate, protein and more, all made from what its body held. Wide gape lets you take bigger prey, and Food vacuoles hold three meals at once.
+- Nisin, a toxin real bacteria make. Turn protein into nisin, store it in a vacuole you can watch fill, and hold Release (B) to lay a line that marks your territory for 15 minutes, or 30 with an upgrade. Bacteria that touch it leak and burst if they take too much. Some shrug it off, and the lake can evolve a sense for it.
+- All the hunting research stands together above the rest of the tech tree, with new goals, tour steps and glossary pages with their sources. Nothing fires unless you press the button.
+- Phosphate now goes round the lake: plankton take it up from the water, and what eats them carries it. The lake's vampires now keep up with the purple sulfur cells they ride.
+- Tidier buttons: when a phone screen runs out of room, the extra buttons go in a list behind More. The build list starts with its sections closed and then stays as you leave it.
+- Carry enzymes and whole complexes straight across other enzymes. Let go on top of one and yours settles in the nearest clear place.
+- Fixed a crash when you pressed Continue right after Save & quit, and a cause of crashes when closing the game on iPhone and iPad. The fatty acid synthase card now says which enzymes you still need for acetyl-CoA.
+
 ## 5.1.0 — The lake comes alive
 
 _24 Dec 2026_
