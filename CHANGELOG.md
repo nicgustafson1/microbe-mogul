@@ -2,6 +2,17 @@
 
 Every update, newest first, in the words the game's own Updates screen uses.
 
+## 5.3.0 — A new look, and one massive tail
+
+_29 Dec 2026_
+
+- Every enzyme has a new look: a clear body round the coils and arrows of its real, published structure. Pockets fit the molecules they hold, scaffold linkers are ribbons too, and the transporters, spear and harpoon are redrawn to match. Settings > Enzyme look has the two older styles.
+- The eukaryotic flagellum: once you have a nucleus, grow one massive tail that pushes six times as hard as a bacterial flagellum. It drives you forwards, runs on ATP only while you swim, and has an On/Off switch on its card. The small ones still do the tight turns.
+- The Shop, in copies that come from an app store: three packs of enzyme skins, Golden glycolysis, Copper Krebs and Pearl respiration. They change looks only and have no effect on play. Buying one supports the developer and is never expected, and you can try each pack free for a minute.
+- Typing works on phones where the on-screen keyboard did not appear, so you can name cells and use the search boxes.
+- The Settings list scrolls, and the title screen's buttons fit on short screens.
+- A new goal, tour steps and glossary pages, with their sources, for the new tail and for how the enzymes are drawn.
+
 ## 5.2.0 — The hunting update
 
 _26 Dec 2026_
